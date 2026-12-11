@@ -4562,6 +4562,11 @@ Any sensory experience that provokes a flood of nostalgia.
 Place of origin or source.
 
 
+### prurience
+an excessive, lewd, or inappropriate interest in sexual matters or someone
+else's sexual behavior.
+
+
 ### puce
 Purplish-brown colour.
 
