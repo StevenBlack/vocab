@@ -3069,6 +3069,12 @@ but most of the time it's used to describe furious anger, as in choking with
 anger.
 
 
+### Load-bearing beliefs
+In construction, a load-bearing structure is one you cannot remove, or the
+whole building falls down. In cognition, a load-bearing belief is one you cannot
+shake, or a person's whole worldview falls down.
+
+
 ### logorrhea
 Diarrhea of the mouth.
 
